@@ -20,11 +20,4 @@ Layouts: Uses VerticalStackLayout and ScrollView for a responsive design.
 
 C# & XAML
 
-🏁 Getting Started
-Clone the repo: git clone https://github.com/your-username/MauiApp2_Controls_test.git
 
-Open the solution in Visual Studio 2022.
-
-Ensure the .NET MAUI workload is installed.
-
-Press F5 to run on Windows, Android, or iOS.
