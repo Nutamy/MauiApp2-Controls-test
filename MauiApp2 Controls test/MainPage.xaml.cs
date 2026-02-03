@@ -9,6 +9,15 @@ namespace MauiApp2_Controls_test
         public MainPage()
         {
             InitializeComponent();
+
+            BirdPicker.ItemsSource = new string[]
+            {
+                "Duck",
+                "Pigeon",
+                "Penguin",
+                "Ostrich",
+                "Owl"
+            };
         }
 
         private void OnCounterClicked(object? sender, EventArgs e)
@@ -33,6 +42,11 @@ namespace MauiApp2_Controls_test
         private void Slider_ValueChanged(object? sender, ValueChangedEventArgs e)
         {
             SliderValue.Text = e.NewValue.ToString("F2"); // Оставим 2 знака для слайдера
+        }
+
+        private void AddBird_Clicked(object sender, EventArgs e)
+        {
+            Birds.Text = Birds.Text + BirdPicker.SelectedItem + Environment.NewLine;
         }
     }
 }
